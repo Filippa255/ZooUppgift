@@ -1,0 +1,320 @@
+    
+    html {
+        scroll-behavior: smooth;
+    }
+
+ 
+    body {
+        text-align: center;
+        margin: 0; /*Utrymme men utanför borders*/
+        color: Black;
+        font-family:  serif;
+        background-color: rgb(243, 222, 199);
+    }
+
+
+    header {
+        background-image: url("images/Zoo.jpg");
+        background-size: cover;            /* fyller hela ytan */
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 600px;   
+        z-index: -2;
+        border: 2px solid black;
+    }
+
+    .side-image {
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        width: 290px;
+        background-size: cover;
+        background-position: center;
+        z-index: -1;
+    }
+    
+    .side-image.left {
+        left: 0;
+        background-image: url("Images/apailian.png");
+
+    }
+
+    .side-image.right {
+        right: 0;
+        background-image: url("Images/apailian2.png");
+    }
+
+    .navbar {
+        overflow: hidden;
+        background-color: #e2c7a7;
+        border-radius: 10px;
+        white-space: nowrap;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        border: 2px solid black;
+
+    }
+
+
+
+
+    .intro p {
+        width: 45%;
+        margin: 0 auto -70px auto; /* centrerar <p> som är inuti blocket*/
+        text-align: center; /* ventrerar texten inuti <p>, topp/bottom=0*/
+      
+    }
+
+    
+
+    
+
+    .navbar a {
+        display: inline-block;
+        margin: 15px 30px;
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .smått-gott ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        list-style: none;
+        font-weight: bold;
+       
+       
+        
+    }
+
+    .smått-gott a {
+        color: rgb(42, 29, 10);
+        text-decoration: none;
+    }
+
+    .smått-gott a:hover {
+        text-decoration: underline;
+       }
+
+   
+
+   
+
+    
+ 
+
+    
+    header h1 {
+        color: white;
+        text-shadow: 2px 2px 4px #000000;
+        font-size: 40px;
+        padding: 10px 0;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+    }
+
+
+    section {
+        padding: 50px 20px;
+    }
+
+    .section-title {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        color: #333;
+
+    }
+
+    .section-title::before,
+    .section-title::after {
+        content: "";
+        flex: 1;
+        height: 2px;
+        background: linear-gradient(to right, transparent, #333, transparent);
+    }
+    .section-title::before {
+        margin-right: 10px;
+    }
+
+    .section-title::after {
+        margin-left: 10px;
+    }
+
+   #djur {
+    padding: 40px;
+   }
+
+   .animal-table {
+    width: 50%;
+    margin: auto;
+    border: 2px solid black;
+   }
+
+  
+   .animal-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border-bottom: 1px solid black;
+   }
+
+   
+
+   .animal-info p {
+    display: flex;
+    align-items: flex-start;
+    margin: 4px 0;
+    padding: 10px;
+   }
+
+   .animal-info a {
+    color: darkgreen;
+    text-decoration: none;
+   }
+
+   .animal-info a:hover {
+    text-decoration: underline;
+   }
+
+    footer {
+        background-color:  #e2c7a7;
+        padding: 20px;
+        text-align: left;
+        border: 2px solid black;
+    }
+
+    .lekpark {
+        max-width: 100%;
+        height: auto;
+        margin-top: 100px;
+        border-radius: 30px;
+        font-size: 15px;
+        font-weight: bold;
+    }
+
+    .lekpark img,
+    .restaurang img,
+    .tivoli img,
+    .shopping img,
+    .karta img {
+        width: 45%;
+        border-radius: 20%;
+
+    }
+
+   
+    
+    
+    .arrow {
+        flex-shrink: 0;
+        font-size: 1.5rem;
+        border: none;
+        color: rgb(10, 9, 9);
+        font-size: 1.5rem;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: transform 0.3s;
+        
+
+    }
+
+    .arrow:hover {
+        transform: scale(1.1);
+    }
+
+    #sliderComment {
+        flex: 0;                  /*texten tar upp allt utrymme mellan knapparna */
+        text-align: center;       /*centrerar texten */
+        margin: 0 10px;           /*lite luft mellan text och knappar */
+        word-wrap: break-word;    /*bryter texten om den är lång */
+    }
+
+
+    .aktuellt {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 4rem;
+        max-width: 100%;
+        margin: 0 auto; 
+
+    }
+
+
+
+    .först {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: bold;
+        width: 45%;
+        gap: 30px;  
+       
+    }
+
+    .först p {
+        background-color: #e2c7a7;
+        padding: 20px;
+        border-radius: 50px;
+    }
+
+
+
+    .comment-img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 20%;
+        border: 2px solid black;   
+    }
+
+   
+    .hitta-container {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 40px;
+        flex-wrap: wrap;
+        
+       
+    }
+
+    .karta img {
+        width: 400px;                /* Bestämd storlek */
+        height: auto;
+        display: block;              /* Tar bort inline-problem */
+    }
+
+
+    
+
+    .hitta {
+        background-color: #e2c7a7;
+        border: 2px solid black;
+        padding: 20px;
+        width: 250px;
+        height: 250px;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .hitta p {
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    #Hitta{
+        text-align: center;
+        
+    }

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="side-image left"></div>
+
+    <div class="side-image right"></div>
+    
+    <header>
+        
+
+        <div>
+            <h1>Systementor Zoo</h1>
+        
+        </div>
+
+    </header>
+
+    <nav class="navbar">
+        <div class="navbaren" id="navbar">
+            <!-- <a href="#Hitta">Hitta till oss</a> -->
+            <!-- <a href="#Nyhetsbrev">Nyhetsbrev</a> -->
+            <a href="https://sv.wikipedia.org/wiki/Tid">
+                <i class="fa-regular fa-clock"></i> Öppettider</a>
+            <a href="#Hitta">
+                <i class="fas fa-phone"></i> Kontakta oss</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <section>
+            <div class="intro">
+                <h2 class="section-title">Planera ditt besök</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis convallis tempus leo eu aenean sed diam urna tempor pulvinar vivamus fringilla lacus nec metus bibendum egestas iaculis massa nisl malesuada lacinia integer nunc posuere ut hendrerit semper vel class aptent taciti sociosqu ad litora torquent per conubia nostra inceptos himenaeos orci varius natoque penatibus et magnis dis parturient montes nascetur ridiculus mus donec rhoncus eros lobortis nulla molestie mattis scelerisque maximus eget fermentum odio phasellus non purus est efficitur laoreet mauris pharetra vestibulum fusce dictum risus blandit quis suspendisse aliquet nisi sodales consequat magna ante condimentum neque at luctus nibh finibus facilisis dapibus etiam interdum tortor ligula congue sollicitudin erat viverra ac tincidunt nam porta elementum.</p>
+            </div>
+            
+        </section>
+        
+        <section class="smått-gott">
+            <ul>
+                <li>
+                    <a href="#djur">
+                        <i class="fas fa-paw"></i> Våra djur
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#Restaurang">
+                        <i class="fa-solid fa-utensils"></i> Restauranger
+                    </a>
+                </li>
+                <li>
+                    <a href="#Lekpark">
+                        <i class="fa-sharp fa-solid fa-child-dress"></i> Lekpark
+                    </a>
+                </li>
+
+                
+                <li>
+                    <a href="#Shopping">
+                        <i class="fa-solid fa-bag-shopping"></i> Shopping
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#Tivoli">
+                        <i class="fa-solid fa-roller-coaster"></i> Tivoli
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+       
+        <section>
+            <h2 class="section-title">Händer hos oss</h2>
+            <div class="aktuellt">
+
+                <button class="arrow" onclick="prevComment()"> ❮ </button>
+                
+                <div class="först">
+                    <img id="sliderImage" src="Images/bamse.webp" alt="Bild med Bamse" class="comment-img">
+                    <p id="sliderComment"></p>
+                </div>
+                
+                <button class="arrow" onclick="nextComment()"> ❯</button>
+
+              </div>
+
+        </section>
+
+        <section id="djur">
+            <h2 class="section-title">Djur</h2>
+            <p>Här har vi alla våra fantastiska djur</p>
+
+            <table class="animal-table">
+             
+                <tr>
+                    <td class="animal-card">
+                        <img src="images/lejon.jpg" alt="Lejonet Simba" width="300">
+
+                        <div class="animal-info">
+                            <p><strong>Namn:</strong> Simba</p>
+                            <p><strong>Art:</strong> Lejon</p>
+                            <p><strong>Vikt:</strong> 190kg</p>
+                            <p><a href="https://sv.wikipedia.org/wiki/Lejon" target="_blank">Lejon</a></p>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="animal-card">
+
+                        <img src="images/zebra.jpg" alt="Zebran Zorro" width="300">
+
+                        <div class="animal-info">
+                            <p><strong>Namn:</strong> Zorro</p>
+                            <p><strong>Art:</strong> Zebra</p>
+                            <p><strong>Vikt:</strong> 400 kg</p>
+                            <p><a href="https://sv.wikipedia.org/wiki/Zebra" target="_blank">Zebra</a></p>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td class="animal-card">
+
+                        <img src="images/giraff.jpg" alt="Giraffen Peter" width="300">
+
+                        <div class="animal-info">
+                            <p><strong>Namn:</strong> Peter</p>
+                            <p><strong>Art:</strong> Giraff</p>
+                            <p><strong>Vikt:</strong> 800 kg</p>
+                            <p><a href="https://sv.wikipedia.org/wiki/Giraff" target="_blank">Giraff</a></p>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+
+        
+        <section id="Lekpark" class="lekpark">
+            <h2 class="section-title">Lekpark till barnen</h2>
+            <p>Vi har en stor lekpark som barnen har tillgång till med <br> gungor, rutschakor, sandlådor och annat roligt!
+                Välkomna hit och lek hur länge ni vill!
+            </p>
+            <img src="images/lekpark.webp" alt="Bild på lekpark">
+        </section>
+
+        <section id="Restaurang" class="restaurang">
+                <h2 class="section-title">Restauranger</h2>
+            <p>Vi har flertal restauranger på området som serverar allt möjligt exempelvis hamburgare till pastarätter</p>
+            <img src="images/mat.jpeg" alt="Bild på mat">
+        </section>
+
+        
+
+        <section id="Tivoli">
+            <div class="tivoli">
+                <h2 class="section-title">Tivoli</h2>
+                <p>Ni är välkomna att ta del av vårat aldeles egna tivoli som är öppet mellan Maj-September</p>
+                <img src="images/karusell.webp" alt="Bild på karusell">
+            </div>
+        </section>
+
+        <section id="Shopping">
+            <div class="shopping">
+                <h2 class="section-title">Shopping</h2>
+                <p>Precis när ni kommer in i parken har vi ett brett utbud av souvernier ni kan ta del av</p>
+                <img src="images/Souvernie.webp" alt="Bild i butik">
+                
+            </div>
+        </section>
+
+
+        <section id="Hitta">
+            
+                <h2 class="section-title"> Hitta till oss </h2>
+
+                <div class="hitta-container">
+                    <div class="karta">
+                        <img src="Images/ZooKarta.png" alt="Karta över Zoo">
+                    </div>
+                
+
+                    <div class="hitta">
+                        <h3>Kontakt</h3>
+                        <p>Adress: Zoovägen 12</p>
+                        <p>Telefon: 08-123 45 67</p>
+                        <p>Email: info@zoo.se</p>
+
+                    </div>
+
+                </div>
+
+           
+        </section>
+
+       
+
+        <footer>
+            <h2>Nyhetsbrev</h2>
+            <p>Fyll i fälten för att prenumerera på vårat nyhetsbrev</p>
+
+            <form action="https://http-echo-server.azurewebsites.net" method="POST">
+              <label for="firstname">Förnamn:</label><br>
+              <input type="text" id="firstname" name="firstname" required><br><br>
+
+              <label for="lastname">Efternamn:</label><br>
+              <input type="text" id="lastname" name="lastname" required><br><br>
+      
+              <label for="email">E-post:</label><br>
+              <input type="email" id="email" name="email" required><br><br>
+      
+              <label for="age">Ålder:</label><br>
+              <input type="number" id="age" name="age" min="1" max="120" required></input><br><br>
+      
+              <button type="submit">Skicka</button>
+            </form>
+        </footer>
+
+      
+        
+    </main>
+    <!--Tydligem bra att hs scriptet längst ner i body då det är säkert mot DOM-manipulation -->
+    <script src="index.js"></script> 
+    
+</body>
+</html>
